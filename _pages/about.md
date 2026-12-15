@@ -58,17 +58,17 @@ All papers are on the [publications](/publications/) page. The [research](/resea
 
 ## research path
 
-| Years           | Role                                              | Main work                                                           |
-| --------------- | ------------------------------------------------- | ------------------------------------------------------------------- |
-| 2026–now        | Senior Software Engineer – ML, Microsoft          | AI for AI infrastructure                                            |
-| 2026            | AI Intern, Tesla                                  | AI for chip design                                                  |
-| 2025            | Machine Learning Research Intern, Synopsys        | GPU optimization and AI for design verification                     |
-| 2024–2026       | M.S. student and research assistant, NYU Tandon   | LLMs for hardware design (NeurIPS 2025)                             |
-| 2022, 2024–2025 | Research collaborator, MIT                        | Multi-agent reinforcement learning                                  |
-| 2021–2024       | Member of Technical Staff, Oracle                 | Log anomaly detection and engineering automation (patent application) |
-| 2019–2021       | Machine Learning Researcher (part-time), Skylark Labs | Face recognition for child rescue (AAAI 2022)                   |
-| 2019            | Research Intern, IISc Bangalore                   | Non-convex optimization for matrix recovery (IEEE TPAMI)            |
-| 2017–2021       | B.Tech. student, NIT Warangal                     | Electronics and communication engineering                           |
+| Years           | Role                                                  | Main work                                                             |
+| --------------- | ----------------------------------------------------- | --------------------------------------------------------------------- |
+| 2026–now        | Senior Software Engineer – ML, Microsoft              | AI for AI infrastructure                                              |
+| 2026            | AI Intern, Tesla                                      | AI for chip design                                                    |
+| 2025            | Machine Learning Research Intern, Synopsys            | GPU optimization and AI for design verification                       |
+| 2024–2026       | M.S. student and research assistant, NYU Tandon       | LLMs for hardware design (NeurIPS 2025)                               |
+| 2022, 2024–2025 | Research collaborator, MIT                            | Multi-agent reinforcement learning                                    |
+| 2021–2024       | Member of Technical Staff, Oracle                     | Log anomaly detection and engineering automation (patent application) |
+| 2019–2021       | Machine Learning Researcher (part-time), Skylark Labs | Face recognition for child rescue (AAAI 2022)                         |
+| 2019            | Research Intern, IISc Bangalore                       | Non-convex optimization for matrix recovery (IEEE TPAMI)              |
+| 2017–2021       | B.Tech. student, NIT Warangal                         | Electronics and communication engineering                             |
 
 The [experience](/experience/) page gives more detail.
 

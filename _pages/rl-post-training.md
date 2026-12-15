@@ -15,15 +15,15 @@ My job at Microsoft is on AI infrastructure, not on model post-training. The wor
 
 ## Where to see each skill
 
-| Skill                                         | Where to see it                                                                                          |
-| --------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Learning from teacher trajectories, DPO       | [R2V Agent](#r2v-agent)                                                                                  |
-| Risk-aware decisions and calibration          | [R2V Agent](#r2v-agent) (step-level router)                                                              |
-| RL objectives in distributed training (FSDP)  | [SkyRL #2409](#trajectory-level-gspo-2409)                                                               |
-| Correct batching and inference for RL systems | [SkyRL #2407, #2408, #2430](#other-skyrl-pull-requests)                                                  |
+| Skill                                         | Where to see it                                                                                                |
+| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Learning from teacher trajectories, DPO       | [R2V Agent](#r2v-agent)                                                                                        |
+| Risk-aware decisions and calibration          | [R2V Agent](#r2v-agent) (step-level router)                                                                    |
+| RL objectives in distributed training (FSDP)  | [SkyRL #2409](#trajectory-level-gspo-2409)                                                                     |
+| Correct batching and inference for RL systems | [SkyRL #2407, #2408, #2430](#other-skyrl-pull-requests)                                                        |
 | GRPO training of LLMs                         | [GRPO for IBM Granite](#grpo-for-ibm-granite-2025), [WatchDog](#watchdog-rl-environment-for-ai-oversight-2026) |
-| Multi-agent RL                                | [Multi-agent RL with MIT collaborators](#multi-agent-rl-with-mit-collaborators-2022-and-20242025)       |
-| Mathematical optimization                     | [IEEE TPAMI paper](/research/#optimization-and-robust-computer-vision-20192021)                          |
+| Multi-agent RL                                | [Multi-agent RL with MIT collaborators](#multi-agent-rl-with-mit-collaborators-2022-and-20242025)              |
+| Mathematical optimization                     | [IEEE TPAMI paper](/research/#optimization-and-robust-computer-vision-20192021)                                |
 
 ## Learning algorithms
 
@@ -45,11 +45,11 @@ R2V trains the student offline (behavioral cloning and DPO). It is not on-policy
 
 Results. These numbers are from the abstract of arXiv version 1. The paper tests four SLM backbones on three benchmarks.
 
-| Benchmark    | Result with R2V                                                                    |
-| ------------ | ---------------------------------------------------------------------------------- |
-| HumanEval+   | 94.3% success, with 0.60% of decisions sent to the teacher LLM                     |
-| TextWorld    | 98.2% success at 41.7% escalation, up from 64.6% with the small model alone        |
-| TerminalBench | 93.3% success with 33.9% LLM calls, about half the cost of a heuristic router     |
+| Benchmark     | Result with R2V                                                               |
+| ------------- | ----------------------------------------------------------------------------- |
+| HumanEval+    | 94.3% success, with 0.60% of decisions sent to the teacher LLM                |
+| TextWorld     | 98.2% success at 41.7% escalation, up from 64.6% with the small model alone   |
+| TerminalBench | 93.3% success with 33.9% LLM calls, about half the cost of a heuristic router |
 
 ## Training systems
 

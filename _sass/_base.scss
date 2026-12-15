@@ -584,6 +584,13 @@ footer.sticky-bottom {
   }
 }
 
+// wide display equations scroll inside their box on small screens
+article mjx-container[jax="CHTML"][display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
 .post-list {
   margin: 0;
   margin-bottom: 40px;
