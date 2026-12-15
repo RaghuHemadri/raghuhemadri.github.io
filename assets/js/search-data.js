@@ -3,50 +3,64 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "about",
+    id: "nav-home",
+    title: "home",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
+  },{id: "nav-rl-amp-post-training",
+          title: "rl &amp; post-training",
+          description: "My work on reinforcement learning, LLM post-training and AI agents, with links to the papers, code and pull requests.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/rl-post-training/";
+          },
+        },{id: "nav-research",
+          title: "research",
+          description: "An overview of my research areas, from optimization and computer vision to LLMs for hardware design and reinforcement learning for AI agents.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "publications",
+          description: "Papers, preprints and patent applications, newest first. My name is in italics. Author order is the order of the published version.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-experience",
+          title: "experience",
+          description: "My jobs, internships, research appointments and education, newest first.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/experience/";
+          },
+        },{id: "nav-honors",
+          title: "honors",
+          description: "Academic honors, research recognition, selective programs, leadership and academic service, with links to the official records.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/honors/";
+          },
+        },{id: "nav-blog",
           title: "blog",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "publications by categories in reversed chronological order.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/publications/";
-          },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "A growing collection of your cool projects.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/projects/";
-          },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Explore my GitHub contributions, projects, and stats—showcasing my work",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
         },{id: "nav-cv",
           title: "cv",
-          description: "TL; DR: This page contains my full resume. Click the PDF icon for a condensed one-page version.",
+          description: "My full CV: experience, education, publications, honors and service, newest first.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-actively-looking-for-full-time-ml-roles",
+        },{id: "post-archived-november-2025-actively-looking-for-full-time-ml-roles",
       
-        title: "Actively looking for full-time ML roles",
+        title: "Archived (November 2025): Actively looking for full-time ML roles",
       
       description: "",
       section: "Posts",
@@ -330,121 +344,193 @@ ninja.data = [{
           window.location.href = "/blog/2025/mlops-overview/";
         
       },
-    },{id: "news-joined-oracle-as-member-of-technical-staff",
-          title: 'Joined oracle as Member of Technical Staff',
+    },{id: "news-joined-oracle-as-a-member-of-technical-staff",
+          title: 'Joined Oracle as a Member of Technical Staff.',
           description: "",
-          section: "News",},{id: "news-filed-first-ever-us-patent",
-          title: 'Filed first ever US Patent',
+          section: "News",},{id: "news-received-three-endowment-prizes-at-nit-warangal-the-salek-chand-memorial-scholarship-the-kalicharan-memorial-scholarship-and-the-chodavarapu-devalsharma-memorial-fund-prize-details",
+          title: 'Received three endowment prizes at NIT Warangal: the Salek Chand Memorial Scholarship, the...',
           description: "",
-          section: "News",},{id: "news-joined-new-york-university-for-ms-in-ce-sparkles-smile",
-          title: 'Joined New York University for MS in CE! :sparkles: :smile:',
+          section: "News",},{id: "news-our-paper-on-low-rank-plus-sparse-matrix-decomposition-with-collaborators-at-iisc-was-published-online-in-ieee-tpami",
+          title: 'Our paper on low-rank plus sparse matrix decomposition, with collaborators at IISc, was...',
           description: "",
-          section: "News",},{id: "news-started-a-new-position-as-graduate-research-assistant-under-prof-siddharth-garg",
-          title: 'Started a new position as Graduate Research Assistant under Prof. Siddharth Garg',
+          section: "News",},{id: "news-my-first-author-paper-censer-was-published-at-aaai-2022-in-the-special-track-on-ai-for-social-impact",
+          title: 'My first-author paper CENSER was published at AAAI 2022, in the Special Track...',
           description: "",
-          section: "News",},{id: "news-selected-as-the-recipient-of-the-david-chang-and-cecilia-m-chang-student-leadership-award",
-          title: 'Selected as the recipient of the David Chang and Cecilia M. Chang Student...',
+          section: "News",},{id: "news-filed-a-u-s-patent-application-with-oracle-as-the-first-listed-inventor-it-was-published-in-september-2025",
+          title: 'Filed a U.S. patent application with Oracle as the first-listed inventor. It was...',
           description: "",
-          section: "News",},{id: "news-joined-synopsys-as-machine-learning-intern",
-          title: 'Joined Synopsys as Machine Learning Intern',
+          section: "News",},{id: "news-started-my-m-s-in-computer-engineering-at-nyu-tandon",
+          title: 'Started my M.S. in Computer Engineering at NYU Tandon.',
           description: "",
-          section: "News",},{id: "news-first-author-paper-veriloc-accepted-at-neurips",
-          title: 'First author paper VeriLoC accepted at NeurIPS',
+          section: "News",},{id: "news-started-as-a-graduate-research-assistant-with-prof-siddharth-garg-at-nyu",
+          title: 'Started as a graduate research assistant with Prof. Siddharth Garg at NYU.',
           description: "",
-          section: "News",},{id: "news-first-inventor-us-patent-is-published-find-it-here",
-          title: 'First inventor US Patent is published. Find it here!',
+          section: "News",},{id: "news-received-the-david-chang-and-cecilia-m-chang-student-leadership-award-from-the-nyu-tandon-ece-department",
+          title: 'Received the David Chang and Cecilia M. Chang Student Leadership Award from the...',
+          description: "",
+          section: "News",},{id: "news-joined-synopsys-as-a-machine-learning-research-intern",
+          title: 'Joined Synopsys as a Machine Learning Research Intern.',
+          description: "",
+          section: "News",},{id: "news-my-first-author-paper-veriloc-was-accepted-at-neurips-2025",
+          title: 'My first-author paper VeriLoC was accepted at NeurIPS 2025.',
+          description: "",
+          section: "News",},{id: "news-my-u-s-patent-application-with-oracle-was-published-as-us-2025-0291700-a1",
+          title: 'My U.S. patent application with Oracle was published as US 2025/0291700 A1.',
+          description: "",
+          section: "News",},{id: "news-our-paper-veridispatcher-on-sending-rtl-generation-tasks-to-the-right-llms-is-on-arxiv",
+          title: 'Our paper VeriDispatcher, on sending RTL generation tasks to the right LLMs, is...',
+          description: "",
+          section: "News",},{id: "news-joined-tesla-as-an-ai-intern-to-work-on-ai-for-chip-design",
+          title: 'Joined Tesla as an AI Intern, to work on AI for chip design....',
+          description: "",
+          section: "News",},{id: "news-my-first-author-paper-r2v-agent-teaching-slms-when-to-ask-for-help-is-on-arxiv",
+          title: 'My first-author paper R2V Agent: Teaching SLMs When to Ask for Help is...',
+          description: "",
+          section: "News",},{id: "news-graduated-from-nyu-tandon-with-an-m-s-in-computer-engineering-and-received-the-myron-m-rosenthal-award-for-best-ms-academic-achievement-in-electrical-and-computer-engineering",
+          title: 'Graduated from NYU Tandon with an M.S. in Computer Engineering, and received the...',
+          description: "",
+          section: "News",},{id: "news-joined-microsoft-as-a-senior-software-engineer-ml-to-work-on-ai-for-ai-infrastructure",
+          title: 'Joined Microsoft as a Senior Software Engineer – ML, to work on AI...',
+          description: "",
+          section: "News",},{id: "news-our-paper-trojanloc-an-llm-framework-that-finds-hardware-trojans-in-rtl-code-was-accepted-at-iccad-2026",
+          title: 'Our paper TrojanLoC, an LLM framework that finds hardware Trojans in RTL code,...',
+          description: "",
+          section: "News",},{id: "news-opened-four-pull-requests-to-skyrl-an-open-source-rl-library-for-llms-one-adds-a-trajectory-level-gspo-objective-for-multi-turn-training",
+          title: 'Opened four pull requests to SkyRL, an open-source RL library for LLMs. One...',
           description: "",
           section: "News",},{id: "projects-social-neuro-rl",
           title: 'Social Neuro RL',
-          description: "Explores context-conditioned reasoning and compositional thinking in AI agents using MARL to enhance coordination, generalization, and cognitive architectures inspired by social neuroscience.",
+          description: "Multi-agent Unity environments (a grid world and a food collector task) and a Q-learning baseline, to study coordination between agents.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/10_project/";
             },},{id: "projects-magnet-multi-agent-generative-network",
           title: 'MAGNET: Multi-Agent Generative Network',
-          description: "Multi-Agent Generative Network, a dual-agent cooperative architecture for data generation, outperforming traditional GANs in producing high-quality images resembling the CelebA dataset.",
+          description: "An image generator in which two agents cooperate, inspired by multi-agent actor-critic learning. Trained to generate images like the CelebA dataset.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/11_project/";
             },},{id: "projects-meta-learning-with-exact-information-estimation",
-          title: 'Meta Learning with exact information estimation',
-          description: "An information-theoretic meta-regularizer to mitigate overfitting in meta-learning by maximizing mutual information using MINE, improving generalization on non-mutually-exclusive tasks.",
+          title: 'Meta-learning with exact information estimation',
+          description: "Extends the paper &quot;Meta-Learning without Memorization&quot;. It estimates the mutual information in the meta-regularizer with MINE, for tasks that are not mutually exclusive.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/12_project/";
-            },},{id: "projects-real-time-healthcare-chatbot-with-end-to-end-mlops-dr-dialog",
-          title: 'Real-Time Healthcare Chatbot with End-to-End MLOps (Dr. Dialog)',
-          description: "Dr. Dialog is a fault-tolerant, MLOps-enabled healthcare assistant built on TinyLLaMA-1.1B, designed to simplify medical jargon and answer non-personalized health queries in real time. The system features distributed GPU training, continuous delivery with ArgoCD, and robust monitoring via Grafana and Prometheus.",
+            },},{id: "projects-dr-dialog-healthcare-chatbot-with-mlops",
+          title: 'Dr. Dialog: healthcare chatbot with MLOps',
+          description: "A team project (4 contributors). An assistant built on TinyLlama-1.1B explains medical terms in health records. The project has distributed GPU training, continuous delivery with Argo CD, and monitoring with Grafana and Prometheus.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/13_project/";
-            },},{id: "projects-parameter-efficient-deep-resnet-with-channel-attention",
-          title: 'Parameter-Efficient Deep ResNet with Channel Attention',
-          description: "Lightweight ResNet variant with Squeeze-and-Excitation attention for CIFAR-10, achieving 96.04% test accuracy under a strict 5M parameter budget. Integrated Mixup, Cutout, AutoAugment, and cosine-annealed SGD for state-of-the-art regularization and convergence.",
+            },},{id: "projects-parameter-efficient-resnet-with-channel-attention",
+          title: 'Parameter-efficient ResNet with channel attention',
+          description: "NYU Deep Learning course project. A ResNet with squeeze-and-excitation blocks reaches 96.04% test accuracy on CIFAR-10 with fewer than 5 million parameters.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/14_project/";
-            },},{id: "projects-parameter-efficient-transformer-for-scalable-nlp-classification",
-          title: 'Parameter-Efficient Transformer for Scalable NLP Classification',
-          description: "Parameter-efficient fine-tuning method using Low-Rank Adaptation (LoRA) on RoBERTa for news text classification. Achieved 86.5% test accuracy with under 1M trainable parameters, demonstrating near state-of-the-art performance at a fraction of computational cost.",
+            },},{id: "projects-lora-fine-tuning-of-roberta-for-text-classification",
+          title: 'LoRA fine-tuning of RoBERTa for text classification',
+          description: "NYU Deep Learning course project. Low-Rank Adaptation (LoRA) on RoBERTa reaches 86.5% test accuracy on news classification with fewer than 1 million trainable parameters.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/15_project/";
-            },},{id: "projects-adversarial-robustness-of-deep-image-classifiers-resnet-34-densenet-121",
-          title: 'Adversarial Robustness of Deep Image Classifiers (ResNet-34, DenseNet-121)',
-          description: "Investigated the vulnerability of ResNet-34 and DenseNet-121 classifiers to adversarial attacks using FGSM, PGD, and a custom patch-based PGD method. Demonstrated near-total degradation of classification accuracy with transferable adversarial examples and provided detailed ablation studies.",
+            },},{id: "projects-adversarial-robustness-of-image-classifiers",
+          title: 'Adversarial robustness of image classifiers',
+          description: "NYU Deep Learning course project. Tests ResNet-34 and DenseNet-121 against FGSM, PGD and a patch-based PGD attack, and measures how well the attacks transfer between models.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/16_project/";
-            },},{id: "projects-reasoning-with-llms-for-cancer-treatment-outcome-prediction",
-          title: 'Reasoning with LLMs for Cancer Treatment Outcome Prediction',
-          description: "A reasoning-aligned LLM framework for predicting cancer treatment outcomes using the MSK-CHORD dataset, integrating Chain-of-Thought prompting and reinforcement learning. Achieved state-of-the-art performance in both accuracy and interpretability for clinical decision support.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/17_project/";
             },},{id: "projects-servicesaverai",
           title: 'ServiceSaverAI',
-          description: "ServiceSaverAI is your personal AI assistant to help you negotiate better deals on ANY service - moving, internet/phone, insurance, healthcare, auto services, home repairs, education, and more! Just tell me what service you need help with and I&#39;ll create a custom strategy. For example: &#39;I need cheaper car insurance&#39; or &#39;Help me negotiate moving costs&#39; or &#39;I want a better phone plan.&#39;",
+          description: "An AI agent that helps a user negotiate better prices for services such as moving, internet and insurance. It uses agent orchestration and the Model Context Protocol (MCP). Built in September 2025.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/18_project/";
+            },},{id: "projects-r2v-agent",
+          title: 'R2V Agent',
+          description: "A small language model agent that learns from a teacher LLM with behavioral cloning and verifier-guided DPO, and asks the teacher for help only at risky steps. First-author arXiv preprint, 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/19_project/";
             },},{id: "projects-age-and-gender-estimation",
           title: 'Age and gender estimation',
-          description: "A CNN-based system using TensorFlow and dlib for accurate age and gender estimation from facial images, enabling multi-face demographic analysis.",
+          description: "A CNN-based system that estimates the age and gender of each face in an image. Built with TensorFlow and dlib.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
+            },},{id: "projects-skyrl-pull-requests",
+          title: 'SkyRL pull requests',
+          description: "Trajectory-level GSPO for multi-turn RL training, and three fixes for batching, padding and the inference prefix cache. Four open draft pull requests, 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/20_project/";
+            },},{id: "projects-grpo-for-ibm-granite",
+          title: 'GRPO for IBM Granite',
+          description: "GRPO training of IBM Granite 3.1 2B on GSM8K and RAGBench, with rule-based rewards for format and correctness. 2025.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/21_project/";
+            },},{id: "projects-watchdog-rl-environment-for-ai-oversight",
+          title: 'WatchDog: RL environment for AI oversight',
+          description: "An OpenEnv environment that trains an agent to find errors, lies and misdirection in multi-agent conversations, with GRPO training of Qwen3-8B. Hackathon project, 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/22_project/";
+            },},{id: "projects-multi-agent-rl-in-particle-environments",
+          title: 'Multi-agent RL in particle environments',
+          description: "MAPPO-based multi-agent RL code with a context-conditioned reparameterization of the policy, written with MIT collaborators in 2022.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/23_project/";
+            },},{id: "projects-groundhog-computer-use-agent-team",
+          title: 'Groundhog: computer-use agent team',
+          description: "A team of NVIDIA Nemotron agents that operates the Azure portal from screenshots, keeps a shared playbook and edits its own harness. Hackathon project, 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/24_project/";
+            },},{id: "projects-veriloc-code",
+          title: 'VeriLoC code',
+          description: "Code for VeriLoC (NeurIPS 2025): line-level prediction of timing and routing congestion from Verilog with LLM embeddings.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/25_project/";
+            },},{id: "projects-gem-active",
+          title: 'GEM-Active',
+          description: "Adds activity-aware profiling and conservative event pruning to GEM, NVIDIA Research&#39;s GPU-accelerated RTL simulator.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/26_project/";
             },},{id: "projects-rally-master-ai",
           title: 'Rally Master AI',
-          description: "An AI-driven badminton training analysis system using perspective transformation and bird’s-eye view analysis to provide data-driven posture correction and performance assessment.",
+          description: "Badminton video analysis. It uses pose estimation and a bird&#39;s-eye-view perspective transform to give feedback on player posture and movement.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
             },},{id: "projects-covivac-bot",
           title: 'Covivac Bot',
-          description: "A telegram bot for real-time vaccine slot availability checks and instant alerts, enabling seamless and efficient appointment booking.",
+          description: "A Telegram bot that checked COVID-19 vaccine slot availability and sent alerts.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
             },},{id: "projects-log-file-summarization",
           title: 'Log File Summarization',
-          description: "A log file summarization tool using the Drain algorithm to extract key insights and patterns, improving system monitoring and troubleshooting efficiency.",
+          description: "A tool that parses log files with the Drain algorithm and summarizes the main message patterns, to help with system monitoring and troubleshooting.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
             },},{id: "projects-3d-scene-reconstruction",
           title: '3D Scene Reconstruction',
-          description: "Accurate 3D maps using for multi-view scene reconstruction.",
+          description: "Multi-view 3D reconstruction for the Image Matching Challenge 2023. It compares three feature matchers (LoFTR, DISK and KeyNetAffNetHardNet) with structure from motion.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
             },},{id: "projects-fitgen-personalized-exercise-planner",
-          title: 'FitGen - Personalized Exercise Planner',
-          description: "Generate personalized exercise plans, optimizing workouts through real-time form feedback to enhance fitness efficiency and reduce injury risk.",
+          title: 'FitGen: personalized exercise planner',
+          description: "Generates exercise plans from a user&#39;s fitness goals and personal data, with genetic algorithms and video pose analysis.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
             },},{id: "projects-reinforcement-learning-with-unity",
-          title: 'Reinforcement Learning with Unity',
-          description: "A RL project using Unity ML Agents, training intelligent agents in virtual environments for applications in gaming, robotics, and simulations.",
+          title: 'Reinforcement learning with Unity',
+          description: "Agents trained with Unity ML-Agents in simulated 3D environments.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/7_project/";
-            },},{id: "projects-pytorch-powered-machine-learning-models",
-          title: 'PyTorch-Powered Machine Learning Models',
-          description: "A comprehensive repository of machine learning models in PyTorch, providing well-structured implementations for applications in computer vision, NLP, and beyond.",
+            },},{id: "projects-machine-learning-models-in-pytorch",
+          title: 'Machine learning models in PyTorch',
+          description: "My early PyTorch implementations of common machine learning models.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/8_project/";
-            },},{id: "projects-stock-trading-using-rl",
-          title: 'Stock Trading using RL',
-          description: "A RL-based stock trading system, training RL agents on historical data to optimize portfolio management and enhance market returns.",
+            },},{id: "projects-stock-trading-with-rl",
+          title: 'Stock trading with RL',
+          description: "An experiment that trains RL agents on historical stock prices. It makes no claim about real trading returns.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
             },},{
+        id: 'social-dblp',
+        title: 'DBLP',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://dblp.org/pid/265/6463.html", "_blank");
+        },
+      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
@@ -457,13 +543,6 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/RaghuHemadri", "_blank");
-        },
-      },{
-        id: 'social-leetcode',
-        title: 'LeetCode',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://leetcode.com/u/rvhemadri/", "_blank");
         },
       },{
         id: 'social-linkedin',
