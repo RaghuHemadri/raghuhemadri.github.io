@@ -1,18 +1,21 @@
 ---
 layout: page
-title: "Actively looking for full-time ML roles"
+title: "Archived (November 2025): Actively looking for full-time ML roles"
 date: 2025-11-26 09:00:00
 description: 
 tags: 
 categories:
 thumbnail: assets/img/prof_pic.jpg
 related_posts: false
+archived: true # hidden from the latest posts on the home page
 images:
   lightbox2: true
   photoswipe: true
   spotlight: true
   venobox: true
 ---
+
+> Archived. I wrote this post in November 2025, when I was looking for a full-time role. I now work at Microsoft. The [home page](https://raghuhemadri.github.io/) has my current information.
 
 ### 👋 Hi, I’m Raghu
 

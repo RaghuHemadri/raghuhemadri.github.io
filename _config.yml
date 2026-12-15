@@ -2,18 +2,18 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Raghu Hemadri # the website title (if blank, full name will be used instead)
+title: Raghu Vamshi Hemadri # the website title (if blank, full name will be used instead)
 first_name: Raghu
-middle_name: V.
+middle_name: Vamshi
 last_name: Hemadri
 contact_note: >
-  The fastest way to get a reply from me is via my NYU email: rh3884@nyu.edu. If I don't respond within a day, feel free to ping me on LinkedIn.
+  I am happy to talk about reinforcement learning, post-training, agent learning and efficient AI systems. Email is the best way to reach me. You can also send me a message on LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  ML Research @ NYU
+  Raghu Vamshi Hemadri is a Senior Software Engineer - ML at Microsoft. His research covers reinforcement learning, LLM post-training, AI agents and ML systems.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: Raghu Vamshi Hemadri, Raghu Hemadri, reinforcement learning, LLM post-training, AI agents, ML systems, AI for chip design # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -63,9 +63,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://raghuhemadri.github.io/assets/img/prof_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -267,8 +267,8 @@ display_categories: ["system-design", "ml"] # these categories will be displayed
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Hemadri, H.]
-  first_name: [Raghu Vamshi, Raghu, R. V., R.]
+  last_name: [Hemadri, H., Raghuvamshi]
+  first_name: [Raghu Vamshi, Raghu, R. V., R., H.]
 
   style: apa
   locale: en
@@ -327,7 +327,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.

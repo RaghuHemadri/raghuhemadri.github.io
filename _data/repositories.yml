@@ -4,11 +4,17 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
-  - RaghuHemadri/Custom-Exercise-Plans
-  - RaghuHemadri/IMC-2023
-  - RaghuHemadri/AI-HealthCare-Assistant
+  - RaghuHemadri/risk-routing-verifier-objective
   - RaghuHemadri/MPE-PPO
+  - RaghuHemadri/sft_grpo_custom_dataset
+  - RaghuHemadri/openenv_hack
+  - RaghuHemadri/GEM-active
+  - RaghuHemadri/CENSER
+  - RaghuHemadri/AEVBComm
+  - RaghuHemadri/Multi-Agent-Reinforcement-Learning-Survey-Papers
+  - RaghuHemadri/Reinforcement-Learning-Reading-List
+  - RaghuHemadri/Custom-Exercise-Plans
   - RaghuHemadri/badminton-game-analysis-using-ML
+  - RaghuHemadri/q-lms-hackathon
   - RaghuHemadri/rh3884_RTES_project
   - RaghuHemadri/rh3884_CSA_project
-  - RaghuHemadri/q-lms-hackathon

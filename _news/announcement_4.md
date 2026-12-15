@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started a new position as Graduate Research Assistant under [Prof. Siddharth Garg](https://engineering.nyu.edu/faculty/siddharth-garg)
+Started as a graduate research assistant with [Prof. Siddharth Garg](https://engineering.nyu.edu/faculty/siddharth-garg) at NYU.

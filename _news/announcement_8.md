@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-10-14 09:00:00-0500
+date: 2025-09-18 10:00:00-0500
 inline: true
 related_posts: false
 ---
 
-First inventor US Patent is published. [Find it here!](https://worldwide.espacenet.com/patent/search/family/097028645/publication/US2025291700A1?q=pn%3DUS2025291700A1)
+My U.S. patent application with Oracle was published as [US 2025/0291700 A1](https://patents.google.com/patent/US20250291700A1/en).

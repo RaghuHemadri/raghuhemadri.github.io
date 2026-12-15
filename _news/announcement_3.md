@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined New York University for MS in CE! :sparkles: :smile:
+Started my M.S. in Computer Engineering at NYU Tandon.

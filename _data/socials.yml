@@ -5,7 +5,7 @@
 # acm_id: # your dl.acm.org/profile/id
 # blogger_url: # your blogger URL
 # bluesky_url: # your bluesky URL
-# dblp_url: # your DBLP profile url
+dblp_url: https://dblp.org/pid/265/6463.html # your DBLP profile url
 # discord_id: # your discord id (18-digit unique numerical identifier)
 email: rh3884@nyu.edu # your email address
 # facebook_id: # your facebook id
@@ -19,7 +19,7 @@ github_username: RaghuHemadri # your GitHub user name
 # keybase_username: # your keybase user name
 # lastfm_id: # your lastfm id
 # lattes_id: # your ID on Lattes (Brazilian Lattes CV)
-leetcode_id: rvhemadri # your LeetCode id
+# leetcode_id: rvhemadri # your LeetCode id
 linkedin_username: raghuhemadri # your LinkedIn user name
 # mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 # medium_username: # your Medium username
