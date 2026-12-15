@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Selected as the recipient of the [David Chang and Cecilia M. Chang Student Leadership Award](https://raghuhemadri.github.io/cv/#awards-1)
+Received the [David Chang and Cecilia M. Chang Student Leadership Award](https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/students/student-awards) from the NYU Tandon ECE department.

@@ -3,9 +3,9 @@ layout: cv
 permalink: /cv/
 title: cv
 nav: true
-nav_order: 5
-cv_pdf: https://drive.google.com/file/d/1x33Dy-kc-HR48yJQeLHJPY3nrFuqEA6Q/view?usp=sharing # you can also use external links here
-description: "TL; DR: This page contains my full resume. Click the PDF icon for a condensed one-page version."
+nav_order: 7
+# cv_pdf: add the link to a current PDF here. The October 2025 PDF (https://drive.google.com/file/d/1x33Dy-kc-HR48yJQeLHJPY3nrFuqEA6Q/view) is out of date.
+description: "My full CV: experience, education, publications, honors and service, newest first."
 toc:
   sidebar: left
 ---

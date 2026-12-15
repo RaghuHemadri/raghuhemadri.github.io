@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-First author paper [VeriLoC](https://arxiv.org/abs/2506.07239) accepted at [NeurIPS](https://neurips.cc/)
+My first-author paper [VeriLoC](https://proceedings.neurips.cc/paper_files/paper/2025/hash/141ad4ee52ba0b1db87483cb8f173c4e-Abstract-Conference.html) was accepted at NeurIPS 2025.

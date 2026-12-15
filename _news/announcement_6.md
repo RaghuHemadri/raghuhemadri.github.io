@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined Synopsys as Machine Learning Intern
+Joined Synopsys as a Machine Learning Research Intern.

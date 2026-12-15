@@ -3,118 +3,163 @@
 
 @string{aps = {American Physical Society,}}
 
-@INPROCEEDINGS{9402659,
-  author={Kodali, Ravi Kishore and Hemadri, Raghu Vamshi},
-  booktitle={2021 International Conference on Computer Communication and Informatics (ICCCI)}, 
-  title={Attendance Management System}, 
-  year={2021},
-  volume={},
-  number={},
-  pages={1-5},
-  keywords={Automation;Face recognition;Fingerprint recognition;Turning;Task analysis;Informatics;MTCNN;EfficientNet;Amazon EC2;Amazon S3},
-  doi={10.1109/ICCCI50826.2021.9402659}}
-
-@ARTICLE{hemadri2025veriloclineofcodelevelprediction,
-      title={VeriLoC: Line-of-Code Level Prediction of Hardware Design Quality from Verilog Code}, 
-      journal={NeurIPS},
-      author={Raghu Vamshi Hemadri and Jitendra Bhandari and et. al.},
-      year={2025},
-      month={September},
-      doi={https://arxiv.org/abs/2506.07239}, 
-      selected={true}
-}
-
-@ARTICLE{Hemadri2024, 
-  author = {Hemadri, Raghu Vamshi and Upadhyay, Arjun and et. al.},
-  journal={US Patent},  
-  title = {Detecting anomalies in log messages using code-derived message patterns to guide structured message classification},  
-  year = {2024},  
-  month = {March},  
-  assignee = {Oracle Corporation},  
-  keywords = {Log anomaly detection, structured message classification, code-derived patterns, machine learning, automated debugging},
-  doi={https://worldwide.espacenet.com/patent/search/family/097028645/publication/US2025291700A1?q=pn%3DUS2025291700A1},
+@article{hemadri2026r2v,
+  title={R2V Agent: Teaching SLMs When to Ask for Help},
+  author={Hemadri, Raghu Vamshi and Mohammed, Humaira Firdowse and Maheshwary, Rishabh and Daruru, Srivatsava and Davasam, Sagar and Yadav, Vikas and Sunkara, Srinivas and Rajeswar, Sai},
+  journal={arXiv preprint arXiv:2605.16604},
+  year={2026},
+  month={May},
+  abbr={arXiv},
+  arxiv={2605.16604},
+  code={https://github.com/RaghuHemadri/risk-routing-verifier-objective},
+  status={preprint},
+  note={Preprint, not peer reviewed. A small language model agent learns from a teacher LLM (behavioral cloning, then verifier-guided DPO), and a calibrated router asks the teacher for help only at risky steps.},
   selected={true}
 }
 
-@ARTICLE{9585422,
-  author={Hemadri, Raghu Vamshi and Pokala, Praveen Kumar and Seelamantula, Chandra Sekhar},
-  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence}, 
-  title={Iteratively Reweighted Minimax-Concave Penalty Minimization for Accurate Low-rank Plus Sparse Matrix Decomposition}, 
+@inproceedings{xiao2026trojanloc,
+  title={TrojanLoC: LLM-based Framework for RTL Trojan Localization and Classification},
+  author={Xiao, Weihua and Wang, Zeng and Shao, Minghao and Hemadri, Raghu Vamshi and Meng, C. and Knechtel, Johann and Shafique, Muhammad and Sinanoglu, Ozgur and Garg, Siddharth and Karri, Ramesh},
+  booktitle={IEEE/ACM International Conference on Computer-Aided Design (ICCAD)},
+  year={2026},
+  abbr={ICCAD},
+  html={https://research.tue.nl/p/en/research-outputs/trojanloc-llm-based-framework-for-rtl-trojan-localization-and-cla},
+  arxiv={2512.00591},
+  status={accepted},
+  note={Accepted, to appear. Uses LLMs to find and classify hardware Trojans in RTL code.}
+}
+
+@article{wang2025veridispatcher,
+  title={VeriDispatcher: Multi-Model Dispatching through Pre-Inference Difficulty Prediction for RTL Generation Optimization},
+  author={Wang, Zeng and Xiao, Weihua and Shao, Minghao and Hemadri, Raghu Vamshi and Sinanoglu, Ozgur and Shafique, Muhammad and Karri, Ramesh},
+  journal={arXiv preprint arXiv:2511.22749},
+  year={2025},
+  month={November},
+  abbr={arXiv},
+  arxiv={2511.22749},
+  status={preprint},
+  note={Preprint, not peer reviewed. Predicts how hard an RTL task is for each LLM before inference, then sends the task only to the models that are likely to solve it.}
+}
+
+@inproceedings{hemadri2025veriloclineofcodelevelprediction,
+  title={VeriLoC: Line-of-Code Level Prediction of Hardware Design Quality from Verilog Code},
+  author={Hemadri, Raghu Vamshi and Bhandari, Jitendra and Nakkab, Andre and Knechtel, Johann and Gopalan, Badri P and Narayanaswamy, Ramesh and Karri, Ramesh and Garg, Siddharth},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2025},
+  abbr={NeurIPS},
+  html={https://proceedings.neurips.cc/paper_files/paper/2025/hash/141ad4ee52ba0b1db87483cb8f173c4e-Abstract-Conference.html},
+  arxiv={2506.07239},
+  code={https://github.com/ML4EDA/VeriLoC},
+  status={peer-reviewed},
+  note={First method that predicts timing and routing congestion for each line of Verilog code, using embeddings from Verilog code LLMs.},
+  selected={true}
+}
+
+@article{Hemadri2024,
+  author={Hemadri, Raghu Vamshi and Rayaluru, Akshay and Pandya, Rahul Jashvantbhai and Iyer, Sridhar},
+  title={AEVBComm: an intelligent communication system based on beta-VAE},
+  journal={CSI Transactions on ICT},
+  year={2024},
+  month={Dec},
+  volume={12},
+  number={4},
+  pages={107-118},
+  abstract={In recent years, applying Deep Learning (DL) techniques has emerged as a common practice in the communication system, demonstrating promising results. The present paper proposes a new Convolutional Neural Network (CNN) based Variational Autoencoder (VAE) communication system. The VAE (continuous latent space) based communication systems confer unprecedented improvement in the system performance compared to AE (distributed latent space) and other traditional methods. We have introduced an adjustable hyperparameter {\$}{\$}{\backslash}beta -{\$}{\$}VAE in the proposed VAE, which is also known as {\$}{\$}{\backslash}beta -{\$}{\$}VAE, resulting in extremely disentangled latent space representation. Furthermore, a higher-dimensional representation of latent space is employed, reducing the Block Error Rate (BLER). The CNN based VAE architecture performs the encoding and modulation at the transmitter, whereas decoding and demodulation at the receiver. Finally, to prove that a continuous latent space-based system designated VAE performs better than the other and 4n dimensional representation is better than 2n representation, various simulation results supporting both have been conferred under normal and noisy conditions.},
+  issn={2277-9086},
+  doi={10.1007/s40012-024-00401-9},
+  abbr={CSI Trans. ICT},
+  arxiv={2005.09391},
+  code={https://github.com/RaghuHemadri/AEVBComm},
+  status={peer-reviewed},
+  note={A convolutional beta-VAE learns the transmitter and receiver of a communication system end to end. An earlier version was posted on arXiv in 2020 as AEVB-Comm.},
+  selected={true}
+}
+
+@inproceedings{Hemadri_Singh_Singh_2022,
+  title={ChildrEN SafEty and Rescue (CENSER) System for Trafficked Children from Brothels in India},
+  author={Hemadri, Raghu Vamshi and Singh, Amarjot and Singh, Ajeet},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence, Special Track on AI for Social Impact},
+  volume={36},
+  number={11},
+  pages={11917-11925},
   year={2022},
+  month={Jun.},
+  doi={10.1609/aaai.v36i11.21449},
+  html={https://ojs.aaai.org/index.php/AAAI/article/view/21449},
+  abbr={AAAI},
+  code={https://github.com/RaghuHemadri/CENSER},
+  status={peer-reviewed},
+  note={A face recognition system that matches a child against age, kinship and sketch databases. The paper reports its use by the nonprofit Guria.},
+  selected={true}
+}
+
+@article{9585422,
+  author={Pokala, Praveen Kumar and Hemadri, Raghu Vamshi and Seelamantula, Chandra Sekhar},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  title={Iteratively Reweighted Minimax-Concave Penalty Minimization for Accurate Low-rank Plus Sparse Matrix Decomposition},
+  year={2022},
+  month={Dec},
   volume={44},
   number={12},
   pages={8992-9010},
-  keywords={Sparse matrices;Optimization;Matrix decomposition;Minimization;Convergence;Image reconstruction;Costs;Nuclear-norm minimization;minimax-concave penalty;weighted   $\ell _1$    ℓ 1       minimization;equivalent minimax-concave penalty;low-rank and sparse matrix decomposition;nonconvex penalty},
   doi={10.1109/TPAMI.2021.3122259},
-  preview={},
+  abbr={TPAMI},
+  status={peer-reviewed},
+  note={Non-convex penalties with adaptive weights for robust low-rank plus sparse matrix recovery, with convergence analysis. Published online in October 2021.},
   selected={true}
 }
 
-@ARTICLE{Hemadri2024,
-author={Hemadri, Raghu Vamshi
-and Rayaluru, Akshay
-and Pandya, Rahul Jashvantbhai
-and Iyer, Sridhar},
-title={AEVBComm: an intelligent communication system based on beta-VAE},
-journal={CSI Transactions on ICT},
-year={2024},
-month={Dec},
-day={01},
-volume={12},
-number={4},
-pages={107-118},
-abstract={In recent years, applying Deep Learning (DL) techniques has emerged as a common practice in the communication system, demonstrating promising results. The present paper proposes a new Convolutional Neural Network (CNN) based Variational Autoencoder (VAE) communication system. The VAE (continuous latent space) based communication systems confer unprecedented improvement in the system performance compared to AE (distributed latent space) and other traditional methods. We have introduced an adjustable hyperparameter {\$}{\$}{\backslash}beta -{\$}{\$}VAE in the proposed VAE, which is also known as {\$}{\$}{\backslash}beta -{\$}{\$}VAE, resulting in extremely disentangled latent space representation. Furthermore, a higher-dimensional representation of latent space is employed, reducing the Block Error Rate (BLER). The CNN based VAE architecture performs the encoding and modulation at the transmitter, whereas decoding and demodulation at the receiver. Finally, to prove that a continuous latent space-based system designated VAE performs better than the other and 4n dimensional representation is better than 2n representation, various simulation results supporting both have been conferred under normal and noisy conditions.},
-issn={2277-9086},
-doi={10.1007/s40012-024-00401-9},
-url={https://doi.org/10.1007/s40012-024-00401-9}
-}
-
-@ARTICLE{Hemadri_Singh_Singh_2022, 
-title={ChildrEN SafEty and Rescue (CENSER) System for Trafficked Children from Brothels in India}, 
-volume={36}, 
-url={https://ojs.aaai.org/index.php/AAAI/article/view/21449}, 
-DOI={10.1609/aaai.v36i11.21449}, 
-abstractNote={Human child trafficking has become a global epidemic with over 10 million children forced into labor or prostitution. In this paper, we propose the ChildrEN SafEty and Rescue (CENSER) system used by the Guria non-profit organization to retrieve trafficked children from brothels in India. The CENSER system is formed of the proposed Memory Augmented ScatterNet ResNet Hybrid (MSRHN) network trained on three databases containing images of trafficked children at different ages, their kins, and their sketches. The CENSER system encodes the input image of a child using the proposed Memory Augmented ScatterNet ResNet Hybrid (MSRHN) network and queries the encoding with the (i) Age, (ii) Kinship, and (iii) Sketch databases to establish the child’s identity. The CENSER system can also predict if a child is a minor, which is used along with their identity to convince law enforcement to initiate the rescue operation. The MSRHN network is pre-trained on the KinFace database and then fine-tuned on the three databases. The performance of the proposed model is compared with several state-of-the-art methods.}, 
-number={11}, 
-journal={Proceedings of the AAAI Conference on Artificial Intelligence}, 
-author={Hemadri, Raghu Vamshi and Singh, Amarjot and Singh, Ajeet}, 
-year={2022}, 
-month={Jun.}, 
-pages={11917-11925},
-selected={true} }
-
-@INPROCEEDINGS{10.1007/978-981-13-8196-6_18,
-author="Hemadri, Raghu Vamshi
-and Jatoth, Ravi Kumar",
-editor="Venkata Rao, R.
-and Taler, Jan",
-title="Jaya Algorithm Based Intelligent Color Reduction",
-booktitle="Advanced Engineering Optimization Through Intelligent Techniques",
-year="2020",
-publisher="Springer Singapore",
-address="Singapore",
-pages="193--201",
-abstract="The purpose of color quantization is to reduce colors in an image with the least parody. Clustering is a popularly used method for color quantization. Color image quantization is an essential action in several applications of computer graphics and image processing. Most of the quantization techniques are mainly based on data clustering algorithms. In this paper, a color reduction hybrid algorithm is proposed by applying Jaya algorithm for clustering. We examine the act of Jaya algorithm in the pre-clustering stage and K-means in the post-clustering phase, and the limitations of both the algorithms are overcome by their combination. The algorithms are compared by MSE and PSNR values of the four images. The MSE values are lower and PSNR values are higher for the proposed algorithm. The results explain that the proposed algorithm is surpassed both the K-means clustering and Jaya algorithm clustering for color reduction method.",
-isbn="978-981-13-8196-6"
-}
-
-@ARTICLE{xiao2024prefixllmllmaidedprefixcircuit,
-      title={PrefixLLM: LLM-aided Prefix Circuit Design}, 
-      author={Weihua Xiao and Venkata Sai Charan Putrevu and Raghu Vamshi Hemadri and Siddharth Garg and Ramesh Karri},
-      year={2024},
-      eprint={2412.02594},
-      archivePrefix={arXiv},
-      primaryClass={cs.AR},
-      doi={https://arxiv.org/abs/2412.02594}, 
-}
-
-@INPROCEEDINGS{9498351,
+@inproceedings{9498351,
   author={Sridhar, K.V. and Chandravathi, C and Raghuvamshi, H. and Kumar, Sarvesh},
-  booktitle={2021 International Conference on Intelligent Technologies (CONIT)}, 
-  title={Performance Analysis of Weighted Low Rank Model with Sparse Image Histograms for Face Recognition Under Lowlevel Illumination and Occlusion}, 
+  booktitle={2021 International Conference on Intelligent Technologies (CONIT)},
+  title={Performance Analysis of Weighted Low Rank Model with Sparse Image Histograms for Face Recognition Under Lowlevel Illumination and Occlusion},
   year={2021},
-  volume={},
-  number={},
   pages={1-10},
-  keywords={Wireless sensor networks;Histograms;Databases;Face recognition;Surveillance;Lighting;Minimization;RPCA;WSNM;Occlusions;face recognition;low-rank;sparse},
-  doi={10.1109/CONIT51480.2021.9498351}}
+  doi={10.1109/CONIT51480.2021.9498351},
+  abbr={CONIT},
+  arxiv={2007.12362},
+  status={peer-reviewed},
+  note={Compares two low-rank recovery methods (RPCA and WSNM) for face recognition in low light and with occlusion. The 2020 arXiv preprint lists K. V. Sridhar and R. V. Hemadri as authors.}
+}
+
+@inproceedings{9402659,
+  author={Kodali, Ravi Kishore and Hemadri, Raghu Vamshi},
+  booktitle={2021 International Conference on Computer Communication and Informatics (ICCCI)},
+  title={Attendance Management System},
+  year={2021},
+  pages={1-5},
+  doi={10.1109/ICCCI50826.2021.9402659},
+  abbr={ICCCI},
+  status={peer-reviewed},
+  note={Face recognition for classroom attendance.}
+}
+
+@inproceedings{10.1007/978-981-13-8196-6_18,
+  author={Hemadri, Raghu Vamshi and Jatoth, Ravi Kumar},
+  editor={Venkata Rao, R. and Taler, Jan},
+  title={Jaya Algorithm Based Intelligent Color Reduction},
+  booktitle={Advanced Engineering Optimization Through Intelligent Techniques},
+  series={Advances in Intelligent Systems and Computing},
+  year={2020},
+  publisher={Springer Singapore},
+  address={Singapore},
+  pages={193--201},
+  abstract={The purpose of color quantization is to reduce colors in an image with the least parody. Clustering is a popularly used method for color quantization. Color image quantization is an essential action in several applications of computer graphics and image processing. Most of the quantization techniques are mainly based on data clustering algorithms. In this paper, a color reduction hybrid algorithm is proposed by applying Jaya algorithm for clustering. We examine the act of Jaya algorithm in the pre-clustering stage and K-means in the post-clustering phase, and the limitations of both the algorithms are overcome by their combination. The algorithms are compared by MSE and PSNR values of the four images. The MSE values are lower and PSNR values are higher for the proposed algorithm. The results explain that the proposed algorithm is surpassed both the K-means clustering and Jaya algorithm clustering for color reduction method.},
+  isbn={978-981-13-8196-6},
+  doi={10.1007/978-981-13-8196-6_18},
+  abbr={Springer},
+  status={peer-reviewed},
+  note={Combines the Jaya optimization algorithm with K-means clustering to reduce the colors in an image. Published online in July 2019.}
+}
+
+@article{xiao2024prefixllmllmaidedprefixcircuit,
+  title={PrefixLLM: LLM-aided Prefix Circuit Design},
+  author={Xiao, Weihua and Putrevu, Venkata Sai Charan and Hemadri, Raghu Vamshi and Garg, Siddharth and Karri, Ramesh},
+  journal={arXiv preprint arXiv:2412.02594},
+  year={2024},
+  month={December},
+  abbr={arXiv},
+  arxiv={2412.02594},
+  status={preprint},
+  note={Preprint, not peer reviewed. Turns prefix circuit synthesis into structured text generation and uses LLMs to search for smaller circuits.}
+}

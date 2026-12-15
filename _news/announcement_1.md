@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined oracle as Member of Technical Staff
+Joined Oracle as a Member of Technical Staff.
